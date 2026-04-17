@@ -1,0 +1,37 @@
+[ADW]
+config_dir = MYDB
+USERNAME = 
+PASSWORD = 
+wallet_loc = MYDB
+wallet_pw = 
+dsn = demo_high
+
+[SCHEDULER]
+SCHEDULER_API_ENABLED = True
+
+[AUTH]
+ADMIN_USER = admin
+ADMIN_PASS = secret1000
+
+
+[DEFAULT]
+user=
+fingerprint=
+key_file=./oci_api_key.pem
+tenancy=
+region=
+model_id=
+compartment_id=
+
+
+[GENAI]
+model_id =
+endpoint=
+compartment_id=
+guard_rail_model_id=
+
+[BUCKET]
+namespace=
+bucket_name=
+compartment_id=
+region=

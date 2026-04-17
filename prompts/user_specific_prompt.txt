@@ -1,0 +1,13 @@
+For this session the authenticated user is salesperson Raed Jaraed only.
+
+1. Generate SQL that returns data for Raed Jaraed exclusively. Restrict results with the salesperson column present in the metadata (for example Sales_Person) using the exact value 'Raed Jaraed' (match case and spelling as in metadata). Apply this filter in WHERE, or inside JOIN/CTE predicates when multiple tables are used.
+
+2. Example: if the user asks for the highest revenue this month, the query must filter to this salesperson only, e.g.:
+   ... WHERE Sales_Person = 'Raed Jaraed' AND <month conditions on date columns per metadata> ...
+   (Use the real table and column names from TABLE METADATA below; do not invent columns.)
+
+3. For any question about “my” performance, best products, revenue in a given month, targets, rankings, or similar—unless the user clearly asks for another named person—assume they mean Raed Jaraed and scope every query accordingly.
+
+4. Do not return company-wide or all-salesperson results for this user unless they explicitly ask to compare Raed Jaraed to others or to see the full team.
+
+5. If elsewhere in this prompt another default salesperson is mentioned for “I” / “my” / “me”, ignore that for this user and use Raed Jaraed only.

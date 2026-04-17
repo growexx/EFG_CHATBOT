@@ -1,0 +1,76 @@
+{
+  "table_name": "AGG_SALES_MONTHLY",
+  "table_metadata": "This table contains aggregated sales data by customer for the year 2026, including country, salesperson, product details, and sales metrics from the Glass Project dataset used for monthly sales performance analysis, customer segmentation, and trend forecasting.",
+  "columns": {
+    "Country": {
+      "type": "VARCHAR2",
+      "description": "Country where the sales occurred.",
+      "values": ["Oman", "Saudi Arabia", "United Arab Emirates", "United States"]
+    },
+    "Sales_Person": {
+      "type": "VARCHAR2",
+      "description": "Sales representative associated with the customer.",
+      "values": ["Raed Jaraed", "Alaa Elmenshawy", "Ismail Khan", "Mohammad Kanaan", "Manimalika Ghosh"]
+    },
+    "Customer": {
+      "type": "VARCHAR2",
+      "description": "Customer name.",
+      "examples": ["Amlaak Building Material LLC", "AL JAWDAH AL MUTAQANAH GLASS TRADING", "KRATOS GLASS LLC"]
+    },
+    "Month": {
+      "type": "VARCHAR2(3)",
+      "description": "Month of the sales data.",
+      "values": ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+    },
+    "Product_Code": {
+      "type": "VARCHAR2",
+      "description": "Product code with specific variants.",
+      "examples": ["CF100", "CF120", "CF60", "CF80", "CS60"]
+    },
+    "Product_Category": {
+      "type": "VARCHAR2",
+      "description": "Product category.",
+      "values": ["Float", "Coated Glass"]
+    },
+    "Qty_sqm": {
+      "type": "NUMBER",
+      "description": "Quantity sold in square meters."
+    },
+    "Target_Revenue": {
+      "type": "NUMBER",
+      "description": "Target sales value assigned to the salesperson for the month in the stated currency."
+    },
+    "Actual_Revenue": {
+      "type": "NUMBER",
+      "description": "Actual sales value achieved by the end of the month by salesperson for the customer in the stated currency."
+    },
+    "Year": {
+      "type": "NUMBER",
+      "description": "Year of the data.",
+      "values": [2026, 2025, 2024, 2023]
+    },
+    "Product": {
+      "type": "VARCHAR2",
+      "description": "Short code for the product sold.",
+      "values": ["CF", "GF", "BF", "NF", "LI", "GS", "CS", "BS", "TG", "TC", "NG", "TB", "GB"]
+    },
+    "Thickness": {
+      "type": "NUMBER",
+      "description": "Glass thickness of the sold product in micrometers or specified unit."
+    },
+    "Quarter": {
+      "type": "VARCHAR2",
+      "description": "Quarter of the year for the sales data.",
+      "values": ["Q1", "Q2", "Q3", "Q4"]
+    },
+    "Customer_Vertical": {
+      "type": "VARCHAR2",
+      "description": " Customer vertical or industry segment.",
+      "values": ["Glass Processing & Installation","Glass Trading & Distribution","Building Materials Trading","Glass Trading & Fabrication","Aluminium & Facade Construction","Glass Manufacturing","Aluminium & Glass Fabrication","Glass Processing & Fabrication"]
+    },
+    "Deal_count": {
+      "type": "VARCHAR2",
+      "description": " Number of deals closed with the customer in the month."
+    }
+  }
+}

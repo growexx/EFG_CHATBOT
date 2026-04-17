@@ -1,0 +1,88 @@
+{
+  "table_name": "EFG_SALES_TRANSACTIONS",
+  "table_metadata": "This table contains cleaned EFG sales transaction records, including customer, product, pricing(net value), sales pipeline details from the Glass Project dataset. It is used for sales performance analysis, product mix analysis, and trend forecasting.",
+  "columns": {
+    "Country": {
+      "type": "VARCHAR2",
+      "description": "Country where the sales transaction occurred.",
+      "values": ["Oman", "Saudi Arabia", "United Arab Emirates", "United States"]
+    },
+    "Sales_Person": {
+      "type": "VARCHAR2",
+      "description": "Name of the sales representative responsible for the transaction.",
+      "values": ["Alaa Elmenshawy", "Ismail Khan", "Raed Jaraed", "Manimalika Ghosh", "Mohammad Kanaan"]
+    },
+    "Customer": {
+      "type": "VARCHAR2",
+      "description": "Customer or company that purchased the product.",
+      "examples": ["GLASS MAESTRO INDUSTRIES L.L.C", "AL JAWDAH AL MUTAQANAH GLASS TRADING", "KRATOS GLASS LLC", "POLYLAND ALUMINIUM AND GLASS - L.L.C - O.P.C", "General Glass International"]
+    },
+    "Invoice_Date": {
+      "type": "DATE",
+      "description": "Date when the invoice was issued for the sales transaction ranging from 2023, 2024 and 2025."
+    },
+    "Product": {
+      "type": "VARCHAR2",
+      "description": "Short code for the product sold.",
+      "values": ["CF", "GF", "BF", "NF", "LI", "GS", "CS", "BS", "TG", "TC", "NG", "TB", "GB"]
+    },
+    "Thickness": {
+      "type": "NUMBER",
+      "description": "Glass thickness of the sold product in micrometers or specified unit."
+    },
+    "Product_Code": {
+      "type": "VARCHAR2",
+      "description": "Full product code identifier representing the specific product variant."
+    },
+    "Product_Category": {
+      "type": "VARCHAR2",
+      "description": "Higher-level product category for the sold item.",
+      "values": ["Coated Glass", "Float"]
+    },
+    "Weight": {
+      "type": "NUMBER",
+      "description": "Total weight of the sold product quantity."
+    },
+    "Qty_Sqm": {
+      "type": "NUMBER",
+      "description": "Quantity sold in square meters."
+    },
+    "Currency": {
+      "type": "VARCHAR2",
+      "description": "Currency used for the transaction values.",
+      "values": ["AED"]
+    },
+    "Net_Revenue": {
+      "type": "NUMBER",
+      "description": "Net sales value of the transaction in the stated currency."
+    },
+    "Payment_Status": {
+      "type": "VARCHAR2",
+      "description": "Payment status for the transaction.",
+      "values": ["Received "]
+    },
+    "PipeLine_Stage": {
+      "type": "VARCHAR2",
+      "description": "Sales pipeline stage for the transaction.",
+      "values": ["Delivered"]
+    },
+    "Year": {
+      "type": "NUMBER",
+      "description": "Year extracted from the invoice date."
+    },
+    "Month": {
+      "type": "NUMBER",
+      "description": "Month extracted from the invoice date.",
+      "values": ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+    },
+    "YearMonth": {
+      "type": "VARCHAR2",
+      "description": "Year-month string representing the reporting period for the sales transaction."
+    },
+    "Quarter": {
+      "type": "NUMBER",
+      "values": ["Q1", "Q2", "Q3", "Q4"],
+      "description": "Quarter derived from the invoice date."
+    }
+  }
+}
